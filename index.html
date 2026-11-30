@@ -67,10 +67,6 @@
       font-size: 0.9rem;
     }
 
-    .checkout-btn:hover {
-      background: #1ebe5d;
-    }
-
     .clear-btn {
       background: #ef4444;
       color: #fff;
@@ -98,12 +94,6 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-
-    .game:hover {
-      transform: translateY(-5px);
-      border-color: #facc15;
     }
 
     .game a.img-link {
@@ -113,7 +103,7 @@
 
     .game img {
       width: 100%;
-      height: 360px;
+      height: 420px;
       object-fit: cover;
       display: block;
     }
@@ -169,15 +159,11 @@
       background: #2563eb;
       color: #fff;
       border: none;
-      padding: 10px;
+      padding: 12px;
       border-radius: 8px;
       font-weight: 600;
       cursor: pointer;
-      font-size: 0.9rem;
-    }
-
-    button.cart-btn:hover {
-      background: #1d4ed8;
+      font-size: 0.95rem;
     }
 
     a.whatsapp-btn {
@@ -186,14 +172,10 @@
       background: #25D366;
       color: #000000;
       text-decoration: none;
-      padding: 10px;
+      padding: 12px;
       border-radius: 8px;
       font-weight: 700;
-      font-size: 0.92rem;
-    }
-
-    a.whatsapp-btn:hover {
-      background: #1ebe5d;
+      font-size: 0.95rem;
     }
 
     footer {
@@ -201,6 +183,7 @@
       color: #8b949e;
       font-size: 0.85rem;
       margin-top: 40px;
+      padding: 0 20px;
     }
   </style>
 </head>
@@ -220,25 +203,25 @@
 
     <!-- 1. GTA VI -->
     <div class="game">
-      <a class="img-link" href="https://wa.me" target="_blank">
+      <a class="img-link" href="https://whatsapp.com">
         <span class="discount-tag">25% OFF</span>
-        <img src="gta-vi.jpg" alt="GTA VI">
+        <img src="Images/gta_vi_marked_price.jpg" alt="GTA VI">
       </a>
       <div class="game-info">
         <h3>GTA VI</h3>
         <p class="price">PS5: <del>KSh 15,000</del> <strong>KSh 11,250</strong></p>
         <div class="btn-group">
           <button class="cart-btn" onclick="addToCart('GTA VI (PS5)', 11250)">+ Add to Cart</button>
-          <a class="whatsapp-btn" href="https://wa.me" target="_blank">📲 Order on WhatsApp</a>
+          <a class="whatsapp-btn" href="https://whatsapp.com">📲 Order on WhatsApp</a>
         </div>
       </div>
     </div>
 
     <!-- 2. EA SPORTS FC 27 -->
     <div class="game">
-      <a class="img-link" href="https://wa.me" target="_blank">
+      <a class="img-link" href="https://whatsapp.com">
         <span class="discount-tag">25% OFF</span>
-        <img src="fc-27.jpg" alt="EA SPORTS FC 27">
+        <img src="Images/ea_sports_fc_27_marked_price.jpg" alt="EA SPORTS FC 27">
       </a>
       <div class="game-info">
         <h3>EA SPORTS FC 27</h3>
@@ -249,32 +232,32 @@
         <div class="btn-group">
           <button class="cart-btn" onclick="addToCart('EA SPORTS FC 27 (PS4)', 7125)">+ Add PS4 to Cart</button>
           <button class="cart-btn" onclick="addToCart('EA SPORTS FC 27 (PS5/Xbox)', 7500)">+ Add PS5/Xbox to Cart</button>
-          <a class="whatsapp-btn" href="https://wa.me%20(PS4%20at%20KSh%207%2C125%20%2F%20PS5%20at%20KSh%207%2C500)" target="_blank">📲 Order on WhatsApp</a>
+          <a class="whatsapp-btn" href="https://whatsapp.com%20(PS4%20at%20KSh%207%2C125%20%2F%20PS5%20at%20KSh%207%2C500)">📲 Order on WhatsApp</a>
         </div>
       </div>
     </div>
 
     <!-- 3. GTA SAN ANDREAS -->
     <div class="game">
-      <a class="img-link" href="https://wa.me" target="_blank">
+      <a class="img-link" href="https://whatsapp.com">
         <span class="discount-tag">25% OFF</span>
-        <img src="gta-sa.jpg" alt="GTA San Andreas">
+        <img src="Images/gta_san_andreas_marked_price.jpg" alt="GTA San Andreas">
       </a>
       <div class="game-info">
         <h3>GTA San Andreas</h3>
         <p class="price">Trilogy Edition: <del>KSh 5,300</del> <strong>KSh 3,975</strong></p>
         <div class="btn-group">
           <button class="cart-btn" onclick="addToCart('GTA San Andreas (Trilogy)', 3975)">+ Add to Cart</button>
-          <a class="whatsapp-btn" href="https://wa.me" target="_blank">📲 Order on WhatsApp</a>
+          <a class="whatsapp-btn" href="https://whatsapp.com">📲 Order on WhatsApp</a>
         </div>
       </div>
     </div>
 
     <!-- 4. GTA V -->
     <div class="game">
-      <a class="img-link" href="https://wa.me" target="_blank">
+      <a class="img-link" href="https://whatsapp.com">
         <span class="discount-tag">25% OFF</span>
-        <img src="gta-v.jpg" alt="GTA V">
+        <img src="Images/gta_v_marked_price.jpg" alt="GTA V">
       </a>
       <div class="game-info">
         <h3>GTA V</h3>
@@ -285,16 +268,16 @@
         <div class="btn-group">
           <button class="cart-btn" onclick="addToCart('GTA V (PS4)', 3375)">+ Add PS4 to Cart</button>
           <button class="cart-btn" onclick="addToCart('GTA V (PS5)', 4125)">+ Add PS5 to Cart</button>
-          <a class="whatsapp-btn" href="https://wa.me%20(PS4%20at%20KSh%203%2C375%20%2F%20PS5%20at%20KSh%204%2C125)" target="_blank">📲 Order on WhatsApp</a>
+          <a class="whatsapp-btn" href="https://whatsapp.com%20(PS4%20at%20KSh%203%2C375%20%2F%20PS5%20at%20KSh%204%2C125)">📲 Order on WhatsApp</a>
         </div>
       </div>
     </div>
 
     <!-- 5. MORTAL KOMBAT 11 -->
     <div class="game">
-      <a class="img-link" href="https://wa.me" target="_blank">
+      <a class="img-link" href="https://whatsapp.com">
         <span class="discount-tag">25% OFF</span>
-        <img src="mk11.jpg" alt="Mortal Kombat 11">
+        <img src="Images/mortal_kombat_11_marked_price.jpg" alt="Mortal Kombat 11">
       </a>
       <div class="game-info">
         <h3>Mortal Kombat 11</h3>
@@ -307,16 +290,16 @@
           <button class="cart-btn" onclick="addToCart('Mortal Kombat 11 (PS4)', 3375)">+ Add PS4 to Cart</button>
           <button class="cart-btn" onclick="addToCart('Mortal Kombat 11 (PS5 Ultimate)', 4125)">+ Add PS5 to Cart</button>
           <button class="cart-btn" onclick="addToCart('Mortal Kombat 11 (Xbox One)', 6375)">+ Add Xbox One to Cart</button>
-          <a class="whatsapp-btn" href="https://wa.me" target="_blank">📲 Order on WhatsApp</a>
+          <a class="whatsapp-btn" href="https://whatsapp.com">📲 Order on WhatsApp</a>
         </div>
       </div>
     </div>
 
     <!-- 6. eFOOTBALL -->
     <div class="game">
-      <a class="img-link" href="https://wa.me" target="_blank">
+      <a class="img-link" href="https://whatsapp.com">
         <span class="discount-tag">FREE</span>
-        <img src="efootball.jpg" alt="eFootball">
+        <img src="Images/efootball_marked_price.jpg" alt="eFootball">
       </a>
       <div class="game-info">
         <h3>eFootball</h3>
