@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Games Store • 25% OFF Sale</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #0d1117;
+      color: #f0f6fc;
+      padding-bottom: 60px;
+    }
+
+    header {
+      background: #161b22;
+      padding: 20px 15px;
+      text-align: center;
+      border-bottom: 2px solid #facc15;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      color: #facc15;
+    }
+
+    header p {
+      font-size: 0.95rem;
+      color: #9ca3af;
+      margin-top: 5px;
+    }
+
+    .top-wa-btn {
+      display: inline-block;
+      margin-top: 14px;
+      background: #25D366;
+      color: #000000;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 25px auto;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 22px;
+    }
+
+    .game {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .img-wrap {
+      position: relative;
+      display: block;
+    }
+
+    .game img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .discount-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: #facc15;
+      color: #000000;
+      font-weight: bold;
+      font-size: 0.8rem;
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+
+    .game-info {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .game h3 {
+      font-size: 1.2rem;
+      color: #ffffff;
+    }
+
+    .price {
+      font-size: 0.95rem;
+      color: #d1d5db;
+      line-height: 1.5;
+    }
+
+    .price del {
+      color: #ef4444;
+      margin-right: 6px;
+    }
+
+    .price strong {
+      color: #facc15;
+      font-size: 1.05rem;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    a.cart-btn {
+      display: block;
+      text-align: center;
+      background: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 0.95rem;
+      width: 100%;
+    }
+
+    a.whatsapp-btn {
+      display: block;
+      text-align: center;
+      background: #25D366;
+      color: #000000;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 0.95rem;
+      width: 100%;
+    }
+
+    footer {
+      text-align: center;
+      color: #8b949e;
+      font-size: 0.85rem;
+      margin-top: 40px;
+      padding: 0 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎮 VIDEO GAMES ON SALE</h1>
+    <p>25% OFF • All Prices Marked in KSh</p>
+    <a class="top-wa-btn" href="https://wa.me">📲 Chat &amp; Order on WhatsApp</a>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. GTA VI -->
+    <div class="game">
+      <a class="img-wrap" href="https://wa.me">
+        <span class="discount-tag">25% OFF</span>
+        <img src="Images/gta_vi_marked_price.jpg" alt="GTA VI">
+      </a>
+      <div class="game-info">
+        <h3>GTA VI</h3>
+        <p class="price">PS5: <del>KSh 15,000</del> <strong>KSh 11,250</strong></p>
+        <div class="btn-group">
+          <a class="cart-btn" href="https://wa.me">🛒 Add to Cart</a>
+          <a class="whatsapp-btn" href="https://wa.me">📲 Order on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. EA SPORTS FC 27 -->
+    <div class="game">
+      <a class="img-wrap" href="https://wa.me">
+        <span class="discount-tag">25% OFF</span>
+        <img src="Images/ea_sports_fc_27_marked_price.jpg" alt="EA SPORTS FC 27">
+      </a>
+      <div class="game-info">
+        <h3>EA SPORTS FC 27</h3>
+        <p class="price">
+          PS4: <del>KSh 9,500</del> <strong>KSh 7,125</strong><br>
+          PS5 / Xbox Series: <del>KSh 10,000</del> <strong>KSh 7,500</strong>
+        </p>
+        <div class="btn-group">
+          <a class="cart-btn" href="https://wa.me">🛒 Add to Cart</a>
+          <a class="whatsapp-btn" href="https://wa.me">📲 Order on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. GTA SAN ANDREAS -->
+    <div class="game">
+      <a class="img-wrap" href="https://wa.me">
+        <span class="discount-tag">25% OFF</span>
+        <img src="Images/gta_san_andreas_marked_price.jpg" alt="GTA San Andreas">
+      </a>
+      <div class="game-info">
+        <h3>GTA San Andreas</h3>
+        <p class="price">Trilogy Edition: <del>KSh 5,300</del> <strong>KSh 3,975</strong></p>
+        <div class="btn-group">
+          <a class="cart-btn" href="https://wa.me">🛒 Add to Cart</a>
+          <a class="whatsapp-btn" href="https://wa.me">📲 Order on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. GTA V -->
+    <div class="game">
+      <a class="img-wrap" href="https://wa.me">
+        <span class="discount-tag">25% OFF</span>
+        <img src="Images/gta_v_marked_price.jpg" alt="GTA V">
+      </a>
+      <div class="game-info">
+        <h3>GTA V</h3>
+        <p class="price">
+          PS4: <del>KSh 4,500</del> <strong>KSh 3,375</strong><br>
+          PS5: <del>KSh 5,500</del> <strong>KSh 4,125</strong>
+        </p>
+        <div class="btn-group">
+          <a class="cart-btn" href="https://wa.me">🛒 Add to Cart</a>
+          <a class="whatsapp-btn" href="https://wa.me">📲 Order on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. MORTAL KOMBAT 11 -->
+    <div class="game">
+      <a class="img-wrap" href="https://wa.me">
+        <span class="discount-tag">25% OFF</span>
+        <img src="Images/mortal_kombat_11_marked_price.jpg" alt="Mortal Kombat 11">
+      </a>
+      <div class="game-info">
+        <h3>Mortal Kombat 11</h3>
+        <p class="price">
+          PS4: <del>KSh 4,500</del> <strong>KSh 3,375</strong><br>
+          PS5 Ultimate: <del>KSh 5,500</del> <strong>KSh 4,125</strong><br>
+          Xbox One: <del>KSh 8,500</del> <strong>KSh 6,375</strong>
+        </p>
+        <div class="btn-group">
+          <a class="cart-btn" href="https://wa.me">🛒 Add to Cart</a>
+          <a class="whatsapp-btn" href="https://wa.me">📲 Order on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. eFOOTBALL -->
+    <div class="game">
+      <a class="img-wrap" href="https://wa.me">
+        <span class="discount-tag">FREE</span>
+        <img src="Images/efootball_marked_price.jpg" alt="eFootball">
+      </a>
+      <div class="game-info">
+        <h3>eFootball</h3>
+        <p class="price">Free-to-play: <strong>FREE</strong></p>
+        <div class="btn-group">
+          <a class="cart-btn" href="https://wa.me">🛒 Add to Cart</a>
+          <a class="whatsapp-btn" href="https://wa.me">📲 Inquire on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. EA SPORTS FC 26 -->
+    <div class="game">
+      <a class="img-wrap" href="https://wa.me">
+        <span class="discount-tag">25% OFF</span>
+        <img src="Images/ea_sports_fc_26_marked_price(3).jpg" alt="EA SPORTS FC 26">
+      </a>
+      <div class="game-info">
+        <h3>EA SPORTS FC 26</h3>
+        <p class="price">
+          PS4: <del>KSh 6,700</del> <strong>KSh 5,025</strong><br>
+          PS5: <del>KSh 7,000</del> <strong>KSh 5,250</strong>
+        </p>
+        <div class="btn-group">
+          <a class="cart-btn" href="https://wa.me">🛒 Add to Cart</a>
